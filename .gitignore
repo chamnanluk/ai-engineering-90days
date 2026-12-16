@@ -1,20 +1,66 @@
+# Virtual environments and Python
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+*.so
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Secrets and local configuration
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+
+# Notebooks and editors
 .ipynb_checkpoints/
+.jupyter/
 .vscode/
 .idea/
-models/
+*.swp
+
+# Models and training artifacts
+models/*
+!models/.gitkeep
 checkpoints/
 *.pt
 *.pth
+*.ckpt
 *.safetensors
+*.bin
+*.onnx
 *.gguf
-data/raw/
-data/processed/
-outputs/
+
+# Data and retrieval stores
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/samples/*
+!data/samples/.gitkeep
+chroma/
+chroma_db/
+vector_store/
+*.sqlite3
+
+# Generated outputs and experiment tracking
+outputs/*
+!outputs/.gitkeep
 logs/
+runs/
+wandb/
+mlruns/
+
+# OS and local compatibility snapshot
+.DS_Store
+Thumbs.db
 requirements-baseline.txt
